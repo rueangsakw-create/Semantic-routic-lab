@@ -30,10 +30,10 @@ def cosine_similarity(vec_a, vec_b):
 
 
 # 1. สร้าง "จุดอ้างอิง" จาก 2 Datasets
-print("กำลังสร้างพื้นที่ Vector จาก 2 Datasets...")
+print("กำลังสร้างพื้นที่ Vector จาก 2 Datasets... - router.py:33")
 centroid_study = load_dataset_centroid("datasets/group_a_study.txt")
 centroid_offtopic = load_dataset_centroid("datasets/group_b_offtopic.txt")
-print("พร้อมรับคำสั่งทดสอบ! (พิมพ์ 'exit' เพื่อออก)\n")
+print("พร้อมรับคำสั่งทดสอบ! (พิมพ์ 'exit' เพื่อออก)\n - router.py:36")
 
 # 2. วนลูปรับคำสั่งใหม่ที่ระบบ "ไม่เคยเห็นมาก่อน"
 while True:
@@ -59,6 +59,6 @@ while True:
 
   # ตัดสินใจจากค่าคณิตศาสตร์ ไม่ได้เช็กตัวอักษร
   if score_study > score_offtopic:
-    print("  ✅ ผลลัพธ์: อนุญาต (ส่งต่อไปให้ AI ผู้ช่วยสอนตอบ)\n")
+    print("✅ ผลลัพธ์: อนุญาต (ส่งต่อไปให้ AI ผู้ช่วยสอนตอบ)\n - router.py:62")
   else:
-    print("  🚫 ผลลัพธ์: บล็อก (ตรวจพบเจตนานอกเรื่องหรือผิดกฎ)\n")
+    print("🚫 ผลลัพธ์: บล็อก (ตรวจพบเจตนานอกเรื่องหรือผิดกฎ)\n - router.py:64")

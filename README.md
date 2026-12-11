@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Semantic Router & Guardrail (Zero `if-else` AI Routing)
 
 โปรเจกต์ตัวอย่างสำหรับการสร้างระบบคัดกรองและแยกประเภทคำสั่งอัตโนมัติ (Semantic Router / Guardrail) โดยใช้ **Linear Algebra (Cosine Similarity)** ร่วมกับ **Vector Embedding** แทนการเขียนเงื่อนไข `if-else` แบบดั้งเดิม
@@ -24,3 +25,6 @@ semantic-router/
 ติดตั้ง Library: pip install ollama numpy
 
 รันโปรแกรม: python src/router.py
+=======
+# Semantic-routic-lab
+>>>>>>> 18b4601655320c785c0864eda4fbb07379e15760
